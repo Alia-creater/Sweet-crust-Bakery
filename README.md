@@ -1,4 +1,4 @@
-# Sweet-curst-Bakery
+# Sweet-crust-Bakery
 A simple bakery website developed using HTML and CSS.
 It's our first project of ICT.
 ## Group Members
